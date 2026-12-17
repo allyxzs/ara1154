@@ -1,0 +1,6 @@
+{
+  "goal": "daily walking minutes",
+  "baseline": 10,
+  "target": 30,
+  "weeks": 8
+}
